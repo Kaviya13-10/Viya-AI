@@ -60,6 +60,7 @@ jobs:
       - name: Install dependencies
         run: |
           pip install -r frontend/requirements.txt
+          pip install numpy scikit-learn
       - name: Run Offline Actions Validation
         run: python3 tests/test_actions_offline.py
 
