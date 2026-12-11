@@ -1,0 +1,203 @@
+{"message": "spent 500 on swiggy", "intent": "LOG_EXPENSE"}
+{"message": "just blew 300 bucks on a movie", "intent": "LOG_EXPENSE"}
+{"message": "paid 1200 for electricity bill", "intent": "LOG_EXPENSE"}
+{"message": "swiggy order cost me 450rs", "intent": "LOG_EXPENSE"}
+{"message": "damn uber took 220 from me", "intent": "LOG_EXPENSE"}
+{"message": "bought groceries for 800", "intent": "LOG_EXPENSE"}
+{"message": "2000 rupees gone on rent today", "intent": "LOG_EXPENSE"}
+{"message": "paid the phone bill, 399", "intent": "LOG_EXPENSE"}
+{"message": "spent five hundred on food", "intent": "LOG_EXPENSE"}
+{"message": "100 rs auto fare", "intent": "LOG_EXPENSE"}
+{"message": "dropped 999 on a new shirt from myntra", "intent": "LOG_EXPENSE"}
+{"message": "chai pe 20 rupaye kharch kiye", "intent": "LOG_EXPENSE"}
+{"message": "paid 5000 towards my credit card bill", "intent": "LOG_EXPENSE"}
+{"message": "swiggy pe 350 kharch hue", "intent": "LOG_EXPENSE"}
+{"message": "naan food ku 200 rooba selavu pannen", "intent": "LOG_EXPENSE"}
+{"message": "gave 150 to the cab guy", "intent": "LOG_EXPENSE"}
+{"message": "blew 3000 on a new pair of shoes", "intent": "LOG_EXPENSE"}
+{"message": "bill vந்து 600 pay pannen electricity ku", "intent": "LOG_EXPENSE"}
+{"message": "recharge ke liye 199 diye", "intent": "LOG_EXPENSE"}
+{"message": "ordered zomato, 320 bucks", "intent": "LOG_EXPENSE"}
+{"message": "got my salary, 45000", "intent": "LOG_INCOME"}
+{"message": "received 2000 as a freelance payment", "intent": "LOG_INCOME"}
+{"message": "earned 500 bucks doing a side gig", "intent": "LOG_INCOME"}
+{"message": "mujhe 10000 mile hai bonus mein", "intent": "LOG_INCOME"}
+{"message": "client paid me 15000 today", "intent": "LOG_INCOME"}
+{"message": "got a refund of 300 from amazon", "intent": "LOG_INCOME"}
+{"message": "credited 5000 rupees today, freelance work", "intent": "LOG_INCOME"}
+{"message": "dad sent me 2000", "intent": "LOG_INCOME"}
+{"message": "got paid 800 for the tuition class", "intent": "LOG_INCOME"}
+{"message": "remind me at 6pm to call mom", "intent": "CREATE_REMINDER"}
+{"message": "set a reminder for tomorrow 9am to pay rent", "intent": "CREATE_REMINDER"}
+{"message": "don't let me forget the dentist appointment at 3", "intent": "CREATE_REMINDER"}
+{"message": "ping me at 10 to take my medicine", "intent": "CREATE_REMINDER"}
+{"message": "nudge me tonight at 8 to log my expenses", "intent": "CREATE_REMINDER"}
+{"message": "mujhe 7 baje yaad dilana bill pay karne ke liye", "intent": "CREATE_REMINDER"}
+{"message": "wake me up at 6am reminder", "intent": "CREATE_REMINDER"}
+{"message": "alert me at 11 to submit the form", "intent": "CREATE_REMINDER"}
+{"message": "can you remind me tomorrow morning to call the bank", "intent": "CREATE_REMINDER"}
+{"message": "went for my morning run", "intent": "MARK_HABIT"}
+{"message": "done with workout", "intent": "MARK_HABIT"}
+{"message": "finished meditating today", "intent": "MARK_HABIT"}
+{"message": "5k done", "intent": "MARK_HABIT"}
+{"message": "did my reading for today", "intent": "MARK_HABIT"}
+{"message": "completed yoga session", "intent": "MARK_HABIT"}
+{"message": "gym done for today", "intent": "MARK_HABIT"}
+{"message": "i journaled today", "intent": "MARK_HABIT"}
+{"message": "i want to start tracking drinking water daily", "intent": "CREATE_HABIT"}
+{"message": "let's add a new habit for journaling", "intent": "CREATE_HABIT"}
+{"message": "track my daily pushups from now on", "intent": "CREATE_HABIT"}
+{"message": "i want to build a habit of reading every day", "intent": "CREATE_HABIT"}
+{"message": "start tracking my sleep habit", "intent": "CREATE_HABIT"}
+{"message": "i want to save 50000 for a trip to goa by december", "intent": "CREATE_GOAL"}
+{"message": "help me save up for a new laptop, target 60000", "intent": "CREATE_GOAL"}
+{"message": "create a goal to save 100000 for emergency fund", "intent": "CREATE_GOAL"}
+{"message": "mujhe shaadi ke liye 200000 bachana hai", "intent": "CREATE_GOAL"}
+{"message": "set up a savings goal of 25000 for a new phone", "intent": "CREATE_GOAL"}
+{"message": "i need to save 15000 for my sister's birthday gift", "intent": "CREATE_GOAL"}
+{"message": "walked 8000 steps today", "intent": "LOG_HEALTH"}
+{"message": "drank 6 glasses of water", "intent": "LOG_HEALTH"}
+{"message": "my weight today is 72 kg", "intent": "LOG_HEALTH"}
+{"message": "logged 10000 steps", "intent": "LOG_HEALTH"}
+{"message": "weighed myself, 65kg", "intent": "LOG_HEALTH"}
+{"message": "remember that my rent is due on the 5th every month", "intent": "REMEMBER"}
+{"message": "just so you know, my landlord's name is Suresh", "intent": "REMEMBER"}
+{"message": "note that i'm allergic to peanuts", "intent": "REMEMBER"}
+{"message": "keep in mind my anniversary is on the 14th", "intent": "REMEMBER"}
+{"message": "remember my bank is HDFC", "intent": "REMEMBER"}
+{"message": "how am i doing this month financially", "intent": null}
+{"message": "what should i invest in", "intent": null}
+{"message": "give me some tips to save more", "intent": null}
+{"message": "hi", "intent": null}
+{"message": "how's the market today", "intent": null}
+{"message": "what's my current streak on my habits", "intent": null}
+{"message": "thank you", "intent": null}
+{"message": "can you explain what a mutual fund is", "intent": null}
+{"message": "what's the difference between a mutual fund and a fixed deposit", "intent": null}
+{"message": "how much have i spent this week", "intent": null}
+{"message": "am i on track with my goals", "intent": null}
+{"message": "what's a good savings rate for my age", "intent": null}
+{"message": "hello viya", "intent": null}
+{"message": "what can you help me with", "intent": null}
+{"message": "is now a good time to buy gold", "intent": null}
+{"message": "did you log my 500 for food?", "intent": null}
+{"message": "is my lunch saved?", "intent": null}
+{"message": "how much did i spend on food today", "intent": null}
+{"message": "what did i log today", "intent": null}
+{"message": "show me my expenses", "intent": null}
+{"message": "did i already add the 500 swiggy expense", "intent": null}
+{"message": "so the 2000 rent is logged right?", "intent": null}
+{"message": "was that 300 movie expense saved", "intent": null}
+{"message": "can you check if i logged my salary this month", "intent": null}
+{"message": "how much have i lent to rahul", "intent": null}
+{"message": "is my water intake logged for today", "intent": null}
+{"message": "what's my total spent on food this week", "intent": null}
+{"message": "should i spend 5000 on this phone?", "intent": null}
+{"message": "if i invest 10000 in this fund what happens", "intent": null}
+{"message": "i'm planning to save 50000 next year", "intent": null}
+{"message": "delete my last expense", "intent": null}
+{"message": "actually that food expense was 400 not 500", "intent": null}
+{"message": "remind me what i spent on groceries", "intent": null}
+{"message": "had dosa for breakfast", "intent": "LOG_MEAL"}
+{"message": "just finished lunch", "intent": "LOG_MEAL"}
+{"message": "ate 2 rotis and dal", "intent": "LOG_MEAL"}
+{"message": "had a plate of biryani for dinner", "intent": "LOG_MEAL"}
+{"message": "snacked on some samosas", "intent": "LOG_MEAL"}
+{"message": "khana kha liya", "intent": "LOG_MEAL"}
+{"message": "saaptaachu", "intent": "LOG_MEAL"}
+{"message": "lent 5000 to my friend arjun", "intent": "LOG_LENDING"}
+{"message": "gave 2000 to my brother", "intent": "LOG_LENDING"}
+{"message": "borrowed 10000 from dad", "intent": "LOG_LENDING"}
+{"message": "i gave rahul 15000 at 3% interest, collect on the 10th", "intent": "LOG_LENDING"}
+{"message": "took a loan of 50000 from my uncle", "intent": "LOG_LENDING"}
+{"message": "my rent is 15000 due on the 1st every month", "intent": "CREATE_BILL"}
+{"message": "electricity bill comes to about 1200 monthly", "intent": "CREATE_BILL"}
+{"message": "i pay 2999 for my gym membership every month", "intent": "CREATE_BILL"}
+{"message": "emi of 8000 on the 15th", "intent": "CREATE_BILL"}
+{"message": "track my broadband bill, 799 monthly", "intent": "CREATE_BILL"}
+{"message": "bought 10 shares of reliance", "intent": "LOG_INVESTMENT"}
+{"message": "started a sip of 3000 in axis bluechip", "intent": "LOG_INVESTMENT"}
+{"message": "invested 25000 in an fd", "intent": "LOG_INVESTMENT"}
+{"message": "put 5000 into gold", "intent": "LOG_INVESTMENT"}
+{"message": "bought some bitcoin, 10000 worth", "intent": "LOG_INVESTMENT"}
+{"message": "add my bp tablet, one at night", "intent": "ADD_MEDICINE"}
+{"message": "track my vitamin d, weekly", "intent": "ADD_MEDICINE"}
+{"message": "i take metformin twice a day", "intent": "ADD_MEDICINE"}
+{"message": "took my medicine", "intent": "TAKE_MEDICINE"}
+{"message": "had my bp tablet", "intent": "TAKE_MEDICINE"}
+{"message": "done with my meds for today", "intent": "TAKE_MEDICINE"}
+{"message": "feeling really anxious about tomorrow", "intent": "LOG_JOURNAL"}
+{"message": "had such a great day today, feeling grateful", "intent": "LOG_JOURNAL"}
+{"message": "i'm so stressed about money lately", "intent": "LOG_JOURNAL"}
+{"message": "300 petrol", "intent": "LOG_EXPENSE"}
+{"message": "parking ke 40 rupaye", "intent": "LOG_EXPENSE"}
+{"message": "coffee 180 at starbucks", "intent": "LOG_EXPENSE"}
+{"message": "medical store 250", "intent": "LOG_EXPENSE"}
+{"message": "450 kharcha hua groceries pe", "intent": "LOG_EXPENSE"}
+{"message": "remind me on the 1st every month to pay rent", "intent": "CREATE_REMINDER"}
+{"message": "set alarm reminder for gym at 6am daily", "intent": "CREATE_REMINDER"}
+{"message": "what are my subscriptions", "intent": null}
+{"message": "who owes me money", "intent": null}
+{"message": "which of my bills is due next", "intent": null}
+{"message": "did the sip go through", "intent": null}
+{"message": "has rahul paid me back yet", "intent": null}
+{"message": "what's my net worth", "intent": null}
+{"message": "summarize my spending this month", "intent": null}
+{"message": "was my medicine marked as taken", "intent": null}
+{"message": "i think i had lunch already today right", "intent": null}
+{"message": "good morning", "intent": null}
+{"message": "lol nice", "intent": null}
+{"message": "that's expensive", "intent": null}
+{"message": "thanks for logging that", "intent": null}
+{"message": "what is the difference between old tax regime and new tax regime?", "intent": null}
+{"message": "should I invest in ELSS or PPF for 80C tax saving?", "intent": null}
+{"message": "how much emergency fund do I need for 6 months?", "intent": null}
+{"message": "can you explain compounding in mutual funds?", "intent": null}
+{"message": "did you record my petrol bill?", "intent": null}
+{"message": "is my breakfast added?", "intent": null}
+{"message": "how much did I spend on groceries this week?", "intent": null}
+{"message": "what are my active goals?", "intent": null}
+{"message": "show me my lending list", "intent": null}
+{"message": "kya mera water log ho gaya?", "intent": null}
+{"message": "naan evalo spend pannen indha maasam?", "intent": null}
+{"message": "eppadi irukinga viya?", "intent": null}
+{"message": "aaj ka budget kitna bacha hai?", "intent": null}
+{"message": "what are the benefits of NPS tier 1?", "intent": null}
+{"message": "is term insurance better than endowment policy?", "intent": null}
+{"message": "how does credit card minimum due trap work?", "intent": null}
+{"message": "what is the safe withdrawal rate in retirement?", "intent": null}
+{"message": "tell me a financial tip", "intent": null}
+{"message": "aaj chai aur samosa pe 50 kharcha hua", "intent": "LOG_EXPENSE"}
+{"message": "swiggy 420 rs dinner", "intent": "LOG_EXPENSE"}
+{"message": "petrol bunk la 500 pottan", "intent": "LOG_EXPENSE"}
+{"message": "rapido ride ku 65 pay pannen", "intent": "LOG_EXPENSE"}
+{"message": "dmart groceries bill 2450", "intent": "LOG_EXPENSE"}
+{"message": "movie ticket and popcorn cost 750", "intent": "LOG_EXPENSE"}
+{"message": "freelance client se 25000 bank me aaye", "intent": "LOG_INCOME"}
+{"message": "salary credit aachu 60000", "intent": "LOG_INCOME"}
+{"message": "got 3500 cash from mom", "intent": "LOG_INCOME"}
+{"message": "drank 3 glasses of water just now", "intent": "LOG_HEALTH"}
+{"message": "walked 6500 steps today", "intent": "LOG_HEALTH"}
+{"message": "weight scale shows 72.5 kg today", "intent": "LOG_HEALTH"}
+{"message": "slept 7.5 hours last night feeling fresh", "intent": "LOG_HEALTH"}
+{"message": "ate 2 idlis and chutney for breakfast", "intent": "LOG_MEAL"}
+{"message": "had curd rice for lunch", "intent": "LOG_MEAL"}
+{"message": "dinner la biryani saapten around 600 calories", "intent": "LOG_MEAL"}
+{"message": "gita ku 5000 kadan kuduthen no interest", "intent": "LOG_LENDING"}
+{"message": "borrowed 15000 from Suresh at 1.5% interest return by 10th", "intent": "LOG_LENDING"}
+{"message": "create goal Buy iPhone with target 80000 by 2026-10-30", "intent": "CREATE_GOAL"}
+{"message": "wanna start saving for Emergency Fund target 150000 by next year", "intent": "CREATE_GOAL"}
+{"message": "start new habit Daily Meditation with 🧘 emoji", "intent": "CREATE_HABIT"}
+{"message": "completed my evening workout", "intent": "MARK_HABIT"}
+{"message": "morning meditation done", "intent": "MARK_HABIT"}
+{"message": "reading 30 mins finished for today", "intent": "MARK_HABIT"}
+{"message": "took my thyroid tablet", "intent": "TAKE_MEDICINE"}
+{"message": "had my evening diabetes medicine", "intent": "TAKE_MEDICINE"}
+{"message": "remind me every day at 8am to take vitamins", "intent": "CREATE_REMINDER"}
+{"message": "remind me on 5th of every month to pay house rent", "intent": "CREATE_REMINDER"}
+{"message": "wifi bill 999 due on 15th every month", "intent": "CREATE_BILL"}
+{"message": "hdfc credit card bill 18500 due on 20th", "intent": "CREATE_BILL"}
+{"message": "invested 10000 in Parag Parikh Flexi Cap mutual fund sip", "intent": "LOG_INVESTMENT"}
+{"message": "bought 5000 rupees digital gold", "intent": "LOG_INVESTMENT"}
+{"message": "feeling super motivated and productive today", "intent": "LOG_JOURNAL"}
+{"message": "remember that my car insurance renewal is in August", "intent": "REMEMBER"}
