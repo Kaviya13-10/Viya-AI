@@ -37,11 +37,9 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: ${{ env.NODE_VERSION }}
-          cache: 'npm'
-          cache-dependency-path: frontend/package-lock.json
 
       - name: Install frontend deps
-        run: cd frontend && npm ci
+        run: cd frontend && npm install
 
       - name: ESLint
         run: cd frontend && npx eslint src/ || true
@@ -83,11 +81,9 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: ${{ env.NODE_VERSION }}
-          cache: 'npm'
-          cache-dependency-path: frontend/package-lock.json
 
       - name: Install dependencies
-        run: cd frontend && npm ci
+        run: cd frontend && npm install
 
       - name: Run Frontend Unit Tests
         run: cd frontend && npx vitest run
@@ -171,7 +167,7 @@ jobs:
           java-version: '17'
 
       - name: Build frontend
-        run: cd frontend && npm ci && npx vite build
+        run: cd frontend && npm install && npx vite build
 
       - name: Capacitor sync
         run: cd frontend && npx cap sync android
